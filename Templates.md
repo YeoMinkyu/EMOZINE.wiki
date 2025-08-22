@@ -1,11 +1,11 @@
 # Issue Template
 
 ---
-name: Feature / User Story
-about: User story with acceptance criteria and dev task breakdown
-title: "[Feature] "
-labels: feature
-assignees: ""
+- name: Feature / User Story
+- about: User story with acceptance criteria and dev task breakdown
+- title: "[Feature] "
+- labels: feature
+- assignees: ""
 ---
 
 ## User Story
