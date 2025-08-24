@@ -1,4 +1,8 @@
 # SplintA
+### Summary
+	•	Finish Delete (confirmId refactor, optimistic update)
+	•	Add pagination to /entries (backend + frontend)
+	•	Add loading/disabled states on all forms
 ⸻
 
 2) User Story: Delete Journal Entry (Refactor + Optimistic Update)
