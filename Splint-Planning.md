@@ -1,4 +1,4 @@
-# Splint #1
+# SplintA
 ⸻
 
 2) User Story: Delete Journal Entry (Refactor + Optimistic Update)
