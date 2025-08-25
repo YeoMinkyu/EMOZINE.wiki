@@ -25,31 +25,31 @@
 ---
 
 ## ✅ Acceptance Criteria
-- [ ] Each entry shows a **Delete** button.  
-- [ ] Clicking **Delete** opens a confirmation modal.  
-- [ ] Clicking **Yes** sends `DELETE /api/entries/:id/` with JWT; on success, the entry disappears from the list without full reload.  
-- [ ] Clicking **No** closes the modal with no changes.  
-- [ ] If the server returns **401**, tokens are cleared and the user is redirected to `/login`.  
-- [ ] If the server returns an error (e.g., 403 or 5xx), show a clear error message and keep the item in the list.  
+- [x] Each entry shows a **Delete** button.  
+- [x] Clicking **Delete** opens a confirmation modal.  
+- [x] Clicking **Yes** sends `DELETE /api/entries/:id/` with JWT; on success, the entry disappears from the list without full reload.  
+- [x] Clicking **No** closes the modal with no changes.  
+- [x] If the server returns **401**, tokens are cleared and the user is redirected to `/login`.  
+- [x] If the server returns an error (e.g., 403 or 5xx), show a clear error message and keep the item in the list.  
 - [ ] Modal is keyboard accessible (focus trap not required for MVP, but Yes/No are focusable).  
-- [ ] Buttons are disabled while the delete request is in progress (prevents double clicks).  
+- [x] Buttons are disabled while the delete request is in progress (prevents double clicks).  
 
 ---
 
 ## 🎨 Frontend Tasks
-- [ ] Replace `isDeletedClicked`/`deletedId` with a single `confirmId` (`null` when closed).  
-- [ ] Modal props: `{ isOpen, onConfirm, onCancel, children }` (keep small and reusable).  
-- [ ] Implement `handleDelete(id)` using **async/await**, success → `setEntries(prev => prev.filter(e => e.id !== id))`.  
-- [ ] Add `deleting` boolean to disable the **Yes** button during the request.  
-- [ ] 401 behavior: on `response.status === 401`, clear tokens, `navigate('/login')`.  
-- [ ] Error display (inline text or toast) on non-OK responses.  
+- [x] Replace `isDeletedClicked`/`deletedId` with a single `confirmId` (`null` when closed).  
+- [x] Modal props: `{ isOpen, onConfirm, onCancel, children }` (keep small and reusable).  
+- [x] Implement `handleDelete(id)` using **async/await**, success → `setEntries(prev => prev.filter(e => e.id !== id))`.  
+- [x] Add `deleting` boolean to disable the **Yes** button during the request.  
+- [x] 401 behavior: on `response.status === 401`, clear tokens, `navigate('/login')`.  
+- [x] Error display (inline text or toast) on non-OK responses.  
 - [ ] Unit test (optional) for `filter` logic or add a quick dev test note.  
 
 ---
 
 ## 🛠️ Backend Tasks (if needed)
-- [ ] Confirm `JournalEntryViewSet` already enforces ownership (e.g., `get_queryset` filters by `request.user`).  
-- [ ] Manually test `DELETE /api/entries/:id/` for:
+- [x] Confirm `JournalEntryViewSet` already enforces ownership (e.g., `get_queryset` filters by `request.user`).  
+- [x] Manually test using **Postman** `DELETE /api/entries/:id/` for:
   - Owner → 204/200  
   - Non-owner → 403 (or 404 depending on filtering strategy)  
   - No token → 401  
