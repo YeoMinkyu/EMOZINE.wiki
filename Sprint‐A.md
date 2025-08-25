@@ -17,8 +17,8 @@
 ### [Feature 1: Delete Journal Entry (Refactor + Optimistic Update)](Delete-Entry-Refactor)
 - ✅ Cleaner state model (`confirmId`) instead of multiple flags.  
 - ✅ Optimistic UI: remove entries immediately on delete.  
-- 🔲 Add better error handling (401, server errors).  
-- 🔲 UX polish (modal focus, button disabling).  
+- ✅ Add better error handling (401, server errors).  
+- ✅ UX polish (modal focus, button disabling).  
 
 ---
 
