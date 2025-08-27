@@ -1,76 +1,86 @@
-# 🏃 Sprint A – Improving Entry Management & UX
+# 🏃 Sprint 3 – UX Polish & Empty States
 
 **Duration:** 1 week  
-**Goal:** Improve journal entry management and user experience by finishing Delete refactor, adding pagination, and polishing form interactions.
+**Goal:** Make the app feel reliable and caring. No surprises for users.  
+Focus on improving how forms and entry lists behave in “edge cases” (loading, empty, invalid input).
 
 ---
 
 ## 🎯 Sprint Goal
-- Provide users with a smoother, more reliable way to manage journal entries.  
-- Ensure all forms give clear feedback during interactions.  
-- Lay the groundwork for scalable entry browsing (pagination).
+- Ensure forms give clear feedback during submission.  
+- Show friendly empty states when no data exists.  
+- Add basic client-side validation to avoid bad inputs.  
+- Make UI more accessible and reduce unnecessary data refetches.
 
 ---
 
 ## 📋 Sprint Backlog
 
-### [Feature 1: Delete Journal Entry (Refactor + Optimistic Update)](Delete-Entry-Refactor)
-- ✅ Cleaner state model (`confirmId`) instead of multiple flags.  
-- ✅ Optimistic UI: remove entries immediately on delete.  
-- ✅ Add better error handling (401, server errors).  
-- ✅ UX polish (modal focus, button disabling).  
+### ✅ Feature 1: Form Loading & Disabled States
+- Forms show a disabled/“Saving…” state while submitting.  
+- Prevent duplicate submissions.  
+- Already implemented in: **Login, Register, CreateEntry, EditEntry**.
 
 ---
 
-### [Feature 2: Pagination for Journal Entries](Pagination-Entries)
-- Implement pagination in backend (`JournalEntryViewSet` with DRF pagination).  
-- Update frontend `EntryList` to support next/previous page navigation.  
-- Show page info (e.g., “Page 1 of X”).  
-- Handle empty states gracefully.  
+### 🚧 Feature 2: Empty States
+- Show helpful messages when:
+  - No journal entries exist (“No entries yet. Start writing!”).  
+  - Filters return no results.  
+- Ensure empty states look intentional, not broken.
 
 ---
 
-### [Feature 3: Loading & Disabled States on Forms](Form-Loading-States)
-- Add `loading` boolean to CreateEntry, EditEntry, Register, and Login forms.  
-- Disable submit buttons while requests are in flight.  
-- Show inline “Loading…” or spinner feedback.  
-- Prevent duplicate submissions / double clicks.  
+### 🚧 Feature 3: Client-Side Validation
+- Add basic checks before hitting the server:
+  - Required fields must not be empty.  
+  - Minimum content length for entries.  
+- Show clear, friendly error messages.
+
+---
+
+### 🚧 Feature 4: Accessibility & Performance Polish
+- Date formatting for entries (e.g., `2025-06-01` → “June 1, 2025”).  
+- Add emoji labels for screen readers (e.g., `😊` → “Happy”).  
+- Avoid unnecessary re-fetches by updating local state when possible.
 
 ---
 
 ## 📊 Sprint Metrics
-- **Stories committed:** 3  
+- **Stories committed:** 4  
 - **Target completion:** 100%  
 - **Definition of Done:**  
   - All acceptance criteria met  
   - Code reviewed & merged  
   - Screenshots/GIFs added in PRs  
-  - Docs/README updated  
+  - Wiki/README updated  
 
 ---
 
 ## 🚧 Risks / Dependencies
-- Pagination may require adjustments in backend filters.  
-- Need to ensure token expiration handling works across Delete + Pagination flows.  
+- Need to ensure validation rules match backend rules (to avoid conflicts).  
+- Accessibility changes (emoji labels) may require additional testing.  
 
 ---
 
 ## 🧪 Demo Plan
-At the end of Sprint A, we should be able to demo:
-1. A user deleting an entry with confirmation → entry disappears immediately.  
-2. A user browsing through multiple pages of entries via pagination controls.  
-3. A user seeing clear loading/disabled button states in forms (Login, Register, Create, Edit).  
+At the end of Sprint 3, we should be able to demo:
+1. Submitting a form → button shows “Saving…” and is disabled.  
+2. A fresh user sees a friendly “No entries yet” message.  
+3. Trying to save an empty or too-short entry shows a clear error.  
+4. Entry list displays readable dates and emoji with labels.  
 
 ---
 
 ## 📎 Links
-- [Feature 1: Delete Refactor & Optimistic UI](Delete-Entry-Refactor)  
-- [Feature 2: Pagination](Pagination-Entries) *(to be drafted)*  
-- [Feature 3: Form Loading States](Form-Loading-States) *(to be drafted)*  
+- [Feature 1: Form Loading States](Delete Entry Refactor) ✅  
+- [Feature 2: Empty States](Empty-States) *(to be drafted)*  
+- [Feature 3: Client-Side Validation](Client-Validation) *(to be drafted)*  
+- [Feature 4: Accessibility & Performance Polish](A11y-Polish) *(to be drafted)*  
 
 ---
 
 ## ✅ Sprint Retrospective (to fill after sprint)
 - What went well:  
 - What can improve:  
-- Next actions:  
+- Next actions: 
