@@ -73,7 +73,7 @@ At the end of Sprint 3, we should be able to demo:
 ---
 
 ## 📎 Links
-- [Feature 1: Form Loading States](Delete Entry Refactor) ✅  
+- [Feature 1: Form Loading States](Form-Loading-States) ✅  
 - [Feature 2: Empty States](Empty-States) *(to be drafted)*  
 - [Feature 3: Client-Side Validation](Client-Validation) *(to be drafted)*  
 - [Feature 4: Accessibility & Performance Polish](A11y-Polish) *(to be drafted)*  
@@ -83,4 +83,4 @@ At the end of Sprint 3, we should be able to demo:
 ## ✅ Sprint Retrospective (to fill after sprint)
 - What went well:  
 - What can improve:  
-- Next actions: 
+- Next actions:  
