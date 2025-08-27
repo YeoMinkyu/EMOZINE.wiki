@@ -18,7 +18,8 @@ Focus on improving how forms and entry lists behave in “edge cases” (loading
 
 ### ✅ Feature 1: Form Loading & Disabled States
 - Forms show a disabled/“Saving…” state while submitting.  
-- Prevent duplicate submissions.  
+- Prevent duplicate submissions.
+- Add emoji labels for screen readers (e.g., `😊` → “Happy”).  
 - Already implemented in: **Login, Register, CreateEntry, EditEntry**.
 
 ---
@@ -41,7 +42,6 @@ Focus on improving how forms and entry lists behave in “edge cases” (loading
 
 ### 🚧 Feature 4: Accessibility & Performance Polish
 - Date formatting for entries (e.g., `2025-06-01` → “June 1, 2025”).  
-- Add emoji labels for screen readers (e.g., `😊` → “Happy”).  
 - Avoid unnecessary re-fetches by updating local state when possible.
 
 ---
