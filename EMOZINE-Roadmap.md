@@ -1,81 +1,55 @@
-# EMOZINE Roadmap (Brief)
+# EMOZINE Roadmap (Next ~2 Months)
 
-## 0) Project foundation (Sprint 0) 
-	•	Repo layout: /backend (Django/DRF) + /frontend (React)
-	•	Basic README, git branching, Issue templates, PR template
-	•	Env setup: .env, settings split, CORS, Prettier/ESLint, Black
+## ✅ 0) Project Foundation (Sprint 0) — *done*
+- Repo layout: `/backend` (Django/DRF) + `/frontend` (React)
+- README, Issue/PR templates, CORS, basic lint/format
 
-## 1) Auth & Access (Sprint 1)
-	•	Backend: JWT (SimpleJWT), register/login endpoints, IsAuthenticated, per-user queryset
-	•	Frontend: Login/Register pages, token storage, protected routes, NavBar login/logout state
-	•	UX: Redirects on success/expired token
-	•	Tests: Manual happy/edge cases; Postman collection
+## ✅ 1) Auth & Access (Sprint 1) — *done*
+- JWT (SimpleJWT), register/login
+- Protected routes, NavBar state
 
-## 2) Journal Core CRUD (Sprint 2)
-	•	Backend: JournalEntry model, serializer, ModelViewSet, ownership checks
-	•	Frontend: CreateEntry, EntryList, EditEntry, Delete with confirm modal
-	•	State: loading/error UX, optimistic updates on delete
-	•	Tests: “Owner only” enforced; 401 flow
+## ✅ 2) Journal Core CRUD (Sprint 2) — *done*
+- Create / List / Edit / Delete
+- Optimistic delete, loading/error basics
 
-## 3) UX polish & Empty states (Sprint 3)
-	•	Empty states, error toasts, form validation, disable buttons while submitting
-	•	Date formatting, emoji accessibility (labels), basic CSS layout
-	•	Performance: avoid unnecessary refetch; derive UI from state
+---
 
-## 4) Quality & Safety (Sprint 4)
-	•	Backend validation: length limits, allowed emojis
-	•	Security: rate limiting (DRF throttling), CSRF awareness (for future session auth), secure settings for prod
-	•	Logging: server logs for 4xx/5xx; client error boundary
-	•	Tests: unit tests for serializers/permissions; integration tests for endpoints
+## 3) UX Polish & Empty States (Sprint 3)
+- Improve empty states, form validation
+- Disable buttons while submitting
+- Better date formatting; emoji labels (a11y)
+- Reduce unnecessary refetches (derive UI from state)
 
-## 5) Persistence & Search (Sprint 5)
-	•	Filters: by date range, emoji
-	•	Pagination in list API and UI
-	•	(Optional) Full‑text search (Postgres search_vector) later
+## 4) Quality, Testing & Safety (Sprint 4)
+- **Backend tests (pytest):** serializer, permissions, CRUD
+- **Frontend tests (RTL):** login, protected route, form submit
+- Backend validation: content/length, allowed emoji
+- DRF throttling, better logs, client error boundary
 
-## 6) Observability & Deploy (Sprint 6)
-	•	Dockerize backend + frontend
-	•	Simple deploy: Render/Fly.io/Heroku (or Railway) + managed Postgres
-	•	Environment separation (dev/staging/prod), prod settings (DEBUG=False), HTTPS
-	•	Monitoring: health check endpoint; uptime check
+## 5) Persistence & Query (Sprint 5)
+- Move to **Postgres** (dev + docker-compose)
+- **Pagination** (DRF & React UI)
+- Filters: emoji + date range
 
-## 7) Product polish (Sprint 7)
-	•	“Mood over time” chart (line/bar), entry detail page
-	•	Edit history (optional), soft delete (trash bin) (optional)
-	•	Keyboard shortcuts, autosave draft (optional)
+## 6) Docker & Deploy (Sprint 6)
+- Dockerize backend + frontend
+- Deploy (Render/Railway/Fly.io) + managed Postgres
+- Env separation (dev/staging/prod), `DEBUG=False`, HTTPS, health check
 
-## 8) Data & Insights (Sprint 8)
-	•	Basic analytics: count entries/week, mood distribution
-	•	Export data (JSON/CSV) for user ownership
+## 7) TypeScript & Reliability (Sprint 7)
+- Introduce **TypeScript** to 1–2 pages (EntryList, Login)
+- Add lightweight types; fix ESLint/TS issues
+- Global 401 interceptor (logout + toast)
 
-## 9) Team habits (continuous)
-	•	Real Issues (user stories + acceptance criteria)
-	•	Feature branches → PRs → review checklist
-	•	Changelog / release notes
-	•	Lightweight design docs for bigger changes
+## 8) Product Polish & Insights (Sprint 8)
+- “Mood over time” chart
+- Basic analytics (entries/week, mood distribution)
+- Export data (CSV/JSON)
 
-⸻
-
-## 🎯 What to showcase for interviews (Netherlands focus)
-	•	Security & Ownership: per‑user data, 401 handling, permissions
-	•	Reliability: error/empty/loading states, optimistic UI
-	•	DX/Team habits: Issues, PRs, code review, README with architecture diagram
-	•	Deploy link: working demo + seeded test user
-	•	Story: why EMOZINE matters (mental health, journaling), how your design supports privacy and gentle UX
-
-⸻
-
-## 🔜 Suggested next 2 sprints (concrete)
-
-### Sprint A (1 week)
-	•	Finish Delete (confirmId refactor, optimistic update)
-	•	Add pagination to /entries (backend + frontend)
-	•	Add loading/disabled states on all forms
-
-### Sprint B (1 week)
-	•	Filters: by emoji + date range
-	•	Error toasts + global 401 interceptor (logout + message)
-	•	README: system diagram + API table
+## 9) Team Habits (continuous)
+- Real Issues (user story + AC) → Branch → PR → Review → Merge
+- Changelog / release notes, mini design docs
+- Screenshots/GIFs on PRs for UX changes
 
 ⸻
 
