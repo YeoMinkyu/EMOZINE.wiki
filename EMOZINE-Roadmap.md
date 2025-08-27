@@ -16,7 +16,6 @@
 
 ## 3) UX Polish & Empty States (Sprint 3)
 - Improve empty states, form validation
-- Disable buttons while submitting
 - Better date formatting; emoji labels (a11y)
 - Reduce unnecessary refetches (derive UI from state)
 
