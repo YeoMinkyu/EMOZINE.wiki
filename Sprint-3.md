@@ -24,7 +24,7 @@ Focus on improving how forms and entry lists behave in “edge cases” (loading
 
 ---
 
-### 🚧 Feature 2: Empty States
+### ✅ Feature 2: Empty States
 - Show helpful messages when:
   - No journal entries exist (“No entries yet. Start writing!”).  
   - Filters return no results.  
