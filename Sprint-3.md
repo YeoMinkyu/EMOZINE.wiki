@@ -32,11 +32,15 @@ Focus on improving how forms and entry lists behave in “edge cases” (loading
 
 ---
 
-### 🚧 Feature 3: Client-Side Validation
+### 🚧 Feature 3: Client-Side Validation & UI polish
 - Add basic checks before hitting the server:
   - Required fields must not be empty.  
   - Minimum content length for entries.  
 - Show clear, friendly error messages.
+- Add placeholder text.
+- Add CSS class for invalid state (red border, small font for error).
+- Show character counter in CreateEntry and EditEntry (e.g., 12/200).
+- Smooth scroll/focus to first invalid field on submit.
 
 ---
 
