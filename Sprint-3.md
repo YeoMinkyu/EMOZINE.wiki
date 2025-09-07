@@ -38,9 +38,9 @@ Focus on improving how forms and entry lists behave in “edge cases” (loading
   - Minimum content length for entries.  
 - Show clear, friendly error messages.
 - Add placeholder text.
-- Add CSS class for invalid state (red border, small font for error).
-- Show character counter in CreateEntry and EditEntry (e.g., 12/200).
-- Smooth scroll/focus to first invalid field on submit.
+- Add CSS class for invalid state (small font for error, disable buttons).
+- Show character counter in CreateEntry and EditEntry (e.g.,200).
+- Smooth focus to first invalid field on submit.
 
 ---
 
