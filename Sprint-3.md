@@ -32,7 +32,7 @@ Focus on improving how forms and entry lists behave in “edge cases” (loading
 
 ---
 
-### 🚧 Feature 3: Client-Side Validation & UI polish
+### ✅ Feature 3: Client-Side Validation & UI polish
 - Add basic checks before hitting the server:
   - Required fields must not be empty.  
   - Minimum content length for entries.  
