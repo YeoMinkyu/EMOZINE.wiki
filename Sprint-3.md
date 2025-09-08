@@ -45,9 +45,10 @@ Focus on improving how forms and entry lists behave in “edge cases” (loading
 ---
 
 ### 🚧 Feature 4: Accessibility & Performance Polish
-- Date formatting for entries (e.g., `2025-06-01` → “June 1, 2025”).  
-- Avoid unnecessary re-fetches by updating local state when possible.
+- **Date formatting** for entries (e.g., `2025-06-01` → “June 1, 2025”).  
+- Avoid unnecessary **re-fetches** by updating local state when possible.
 - Polish UI/UX of Navbar
+- Polish UI/UX of EntryList(or Dashboard)
 
 ---
 
