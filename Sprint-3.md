@@ -39,7 +39,7 @@ Focus on improving how forms and entry lists behave in “edge cases” (loading
 - Show clear, friendly error messages.
 - Add placeholder text.
 - Add CSS class for invalid state (small font for error, disable buttons).
-- Show character counter in CreateEntry and EditEntry (e.g.,200).
+- Show character counter in CreateEntry and EditEntry (e.g.,200 characters).
 - Smooth focus to first invalid field on submit.
 
 ---
